@@ -6,8 +6,8 @@
     "name": "Mihir Kavishwar",
     "url": "https://github.com/mihirkavi"
   },
-  "homepage": "https://github.com/mihirkavi/uspto-patent-research-plugin",
-  "repository": "https://github.com/mihirkavi/uspto-patent-research-plugin",
+  "homepage": "https://github.com/mihirkavi/PatentPlugin",
+  "repository": "https://github.com/mihirkavi/PatentPlugin",
   "license": "MIT",
   "keywords": [
     "uspto",
@@ -29,8 +29,8 @@
       "Analysis",
       "Read-only USPTO data"
     ],
-    "websiteURL": "https://github.com/mihirkavi/uspto-patent-research-plugin",
-    "privacyPolicyURL": "https://github.com/mihirkavi/uspto-patent-research-plugin/blob/main/PRIVACY.md",
+    "websiteURL": "https://github.com/mihirkavi/PatentPlugin",
+    "privacyPolicyURL": "https://github.com/mihirkavi/PatentPlugin/blob/main/PRIVACY.md",
     "defaultPrompt": [
       "Search USPTO records for prior art related to this invention.",
       "Review the prosecution history for this application.",

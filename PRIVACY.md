@@ -16,4 +16,4 @@ The API key is read from the local `USPTO_ODP_API_KEY` environment variable at r
 
 The server exposes only read-only public-record requests. It cannot file applications, sign documents, pay fees, or modify USPTO data.
 
-Questions or privacy reports can be opened through the repository's [GitHub issues](https://github.com/mihirkavi/uspto-patent-research-plugin/issues) without including confidential invention details or credentials.
+Questions or privacy reports can be opened through the repository's [GitHub issues](https://github.com/mihirkavi/PatentPlugin/issues) without including confidential invention details or credentials.

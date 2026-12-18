@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please use [GitHub's private vulnerability reporting](https://github.com/mihirkavi/uspto-patent-research-plugin/security/advisories/new) when available. Do not include API keys, confidential inventions, unpublished patent disclosures, or personal data in a public issue.
+Please use [GitHub's private vulnerability reporting](https://github.com/mihirkavi/PatentPlugin/security/advisories/new) when available. Do not include API keys, confidential inventions, unpublished patent disclosures, or personal data in a public issue.
 
 ## Security design
 

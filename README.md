@@ -22,7 +22,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-14233c?style=flat-square"></a>
   <img alt="Codex plugin, Python standard library" src="https://img.shields.io/badge/Codex%20%C2%B7%20MCP%20%C2%B7%20Python%20stdlib-14233c?style=flat-square">
   <img alt="Read-only" src="https://img.shields.io/badge/access-read--only-a85f2e?style=flat-square">
-  <a href="https://github.com/mihirkavi/uspto-patent-research-plugin/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mihirkavi/uspto-patent-research-plugin/ci.yml?branch=main&style=flat-square&label=CI&color=14233c"></a>
+  <a href="https://github.com/mihirkavi/PatentPlugin/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mihirkavi/PatentPlugin/ci.yml?branch=main&style=flat-square&label=CI&color=14233c"></a>
 </p>
 
 > [!IMPORTANT]
@@ -76,7 +76,7 @@ The bundled skill adds the research method: [patent workflow](plugins/uspto-pate
 You need Codex with plugin support, Python 3.10 or newer, and a USPTO.gov account with ODP access and an API key from the [USPTO getting-started page](https://data.uspto.gov/apis/getting-started).
 
 ```bash
-codex plugin marketplace add mihirkavi/uspto-patent-research-plugin
+codex plugin marketplace add mihirkavi/PatentPlugin
 codex plugin add uspto-patent-research@patent-research
 ```
 

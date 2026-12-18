@@ -31,7 +31,7 @@ For persistent use, prefer the desktop application's secure environment-variable
 The plugin already includes its MCP configuration. Install it from the public marketplace repository:
 
 ```bash
-codex plugin marketplace add https://github.com/mihirkavi/uspto-patent-research-plugin
+codex plugin marketplace add https://github.com/mihirkavi/PatentPlugin
 codex plugin add uspto-patent-research@patent-research
 ```
 
